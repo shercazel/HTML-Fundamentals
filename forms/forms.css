@@ -1,0 +1,59 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+h2,
+div {
+    margin: 1%;
+    padding: 1%;
+    text-align: center;
+}
+
+#checkboxs {
+    margin-left: 0px;
+
+}
+
+#adress {
+    background-color: rgb(162, 215, 208);
+    border-radius: 5px;
+    border-style: solid 1px;
+    border-color: rgb(209, 243, 231);
+}
+
+input[id="order-name"],
+[id="user-address1"] {
+    background-color: rgb(234, 14, 246);
+    height: 20px;
+    color: aqua;
+    border: none;
+    border-radius: 10px;
+}
+[id="order-state"],[id="user-address2"]{
+    background-color: rgb(71, 226, 174);
+    border-radius: 10px;
+
+}
+
+[value="Laguna"] {
+    background-color: rgb(71, 226, 174);
+    transition: 0.2s;
+    border-radius: 10px;
+
+}
+[value="Laguna"]:hover{
+    background-color: rgb(165, 228, 96);
+}
+[id="order-zip"] {
+    background-color: rgba(6, 236, 253, 0.771);
+    border-radius: 10px;
+}
+[id="order-city"]{
+    background-color: darksalmon;
+}
+img{
+
+width: 20rem;
+height: 20%;
+}

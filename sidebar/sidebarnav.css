@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    background-color: rgb(24, 194, 220);
+}
+
+nav {
+    height: 100%;
+    width: 320px;
+    background-color: #63e8ff;
+    position: fixed;
+    box-shadow: 0 0 20px 0.5px rgba(0, 0, 0, 0.5);
+    border-top-right-radius: 20px;
+}
+
+img {
+    border-radius: 50px;
+    box-shadow: -10px 2px 10px 0.5px rgb(54, 165, 183);
+}
+
+.Brand-Name {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Brand-Tagline {
+    font-size: 15px;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+}
+
+.Brand-Container {
+    text-align: center;
+    margin: 0px;
+    margin-top: 20px;
+    background-color: #63e8ff;
+
+
+}
+
+.Nav-Links {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    margin: 30px 0px;
+    transition: ease-in 0.2s;
+
+}
+
+.Nav-Link {
+    text-decoration: none;
+    display: block;
+    color: rgb(3, 6, 62);
+    padding: 10px 10px;
+    margin: 10px 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+}
+
+.Nav-Link:hover {
+    background-color: rgba(24, 194, 220, 0.763);
+
+}
+
+.LogOut {
+    text-decoration: none;
+    position: absolute;
+    left: 20px;
+    bottom: 0;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    padding: 10px 20px;
+    background-color: rgba(24, 194, 220, 0.474);
+    border-radius: 50px;
+
+
+}
+
+#Switch {
+    text-decoration: none;
+    position: absolute;
+    left: 140px;
+    bottom: 0;
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    background-color: rgba(24, 194, 220, 0.479);
+    border-radius: 50px;
+
+}
+
+#Switch:hover,
+.LogOut:hover {
+    background-color: rgba(24, 194, 220, 0.763);
+    box-shadow: 0 0 20px 0.5px rgba(24, 194, 220, 0.297);
+
+}
+
+header h4 {
+    position: fixed;
+    top: 20px;
+    left: 800px;
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(3, 6, 62);
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+section .comment1 {
+    position: fixed;
+    top: 100px;
+    left: 350px;
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(3, 6, 62);
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin: 30px;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+section .comment2 {
+    position: fixed;
+    top: 270px;
+    left: 350px;
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(3, 6, 62);
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin: 30px;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+section .comment3 {
+    position: fixed;
+    top: 500px;
+    left: 350px;
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(3, 6, 62);
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin: 30px;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+
+}
+h4:hover,.comment1:hover,.comment2:hover,.comment3:hover{
+    background-color: rgba(24, 194, 220, 0.763);
+
+}

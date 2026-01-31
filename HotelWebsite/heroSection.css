@@ -1,0 +1,221 @@
+.HERO_SECTION {
+
+    width: 100%;
+    height: 100%;
+    background: url('logo/background/pexels-photo-271639.webp') center center no-repeat;
+    background-size: cover;
+    opacity: 0.8;
+    z-index: 1;
+    margin-bottom: 0%;
+
+}
+
+#HeroSection {
+    margin-top: 2rem;
+    margin-left: 3rem;
+    max-width: 60%;
+    min-width: 20rem;
+    position: absolute;
+    width: 60%;
+    height: 20rem;
+    padding: 5rem;
+}
+
+.MainHeadline {
+    height: clamp(10rem, 40% 20rem);
+    min-height: 40%;
+    width: 150%;
+    padding: 2rem;
+    min-width: 40%;
+    font-family: sans-serif;
+    font-weight: bolder;
+    font-size: clamp(2rem, 10vh, 1rem);
+
+}
+
+.subheadLine {
+    height: 60%;
+    width: 150%;
+    min-width: 15rem;
+    padding: 2rem;
+}
+
+.BookNow {
+    display: inline-block;
+    width: 30%;
+    height: 33%;
+    padding: 0.5rem;
+    text-align: center;
+
+}
+
+#btnBookNow {
+    position: relative;
+    height: 130%;
+    width: 5rem;
+    min-width: 70%;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(243, 192, 125);
+    box-shadow: -0.4rem 0.5rem 1rem rgba(62, 40, 8, 0.66);
+    font-weight: bolder;
+    color: rgba(41, 25, 2, 0.966);
+    animation-name: myHoverButton;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+#btnBookNow:hover,
+#buttons:hover {
+    background-color: rgb(252, 144, 4);
+
+}
+
+
+@keyframes myHoverButton {
+    from {
+        background-color: rgb(252, 144, 4);
+    }
+
+    20% {
+        background-color: rgb(185, 127, 50);
+
+    }
+
+    50% {
+        background-color: rgb(255, 194, 108);
+
+    }
+
+    70% {
+        background-color: rgb(248, 222, 185);
+
+    }
+
+    100% {
+        background-color: rgb(248, 222, 185);
+
+    }
+}
+
+
+
+.LogoAnimation {
+    position: absolute;
+    height: 20rem;
+    width: 20rem;
+    background-size: cover;
+    right: 6%;
+    top: 30%;
+    margin-right: 10rem;
+    filter: opacity(0.95);
+    border-radius: 0.4rem;
+    padding: 1rem;
+    background: url('logo/background/hotel-1831072_1280.jpg') center center no-repeat;
+    background-size: cover;
+
+    a {
+        border-radius: 50%;
+        display: inline-block;
+        box-shadow: 0px 0px 100px rgb(255, 255, 255);
+    }
+}
+
+#LogoAnimation1 {
+    height: 5rem;
+    width: 5rem;
+    position: absolute;
+    animation-name: myLogoAnimation;
+    animation-play-state: running;
+    animation-duration: 20s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    margin-left: 0%;
+    background: url('logo/background/pexels-photo-271639.webp') center center / cover no-repeat;
+}
+
+#LogoAnimation2 {
+    height: 5rem;
+    width: 5rem;
+    position: absolute;
+    animation-name: myLogoAnimation;
+    animation-play-state: running;
+    animation-duration: 20s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    margin-left: 0%;
+    background: url('logo/background/pexels-photo-271639.webp') center center / cover no-repeat;
+}
+
+#LogoAnimation3 {
+    height: 5rem;
+    width: 5rem;
+    position: absolute;
+    animation-name: myLogoAnimation;
+    animation-play-state: running;
+    animation-duration: 20s;
+    animation-delay: 4s;
+    animation-iteration-count: infinite;
+    margin-left: 0%;
+    background: url('logo/background/pexels-photo-271639.webp') center center / cover no-repeat;
+}
+
+#LogoAnimation4 {
+    height: 5rem;
+    width: 5rem;
+    position: absolute;
+    animation-name: myLogoAnimation;
+    animation-play-state: running;
+    animation-duration: 6s;
+    animation-delay: 10s;
+    animation-iteration-count: infinite;
+    margin-left: 0%;
+    background: url('logo/background/pexels-photo-271639.webp') center center / cover no-repeat;
+}
+
+
+@keyframes myLogoAnimation {
+    0% {
+        background-color: bisque;
+        left: 0%;
+        top: 0%;
+
+    }
+
+    25% {
+        background-color: bisque;
+        left: 100%;
+        top: 0%;
+
+    }
+
+    50% {
+        background-color: bisque;
+        left: 100%;
+        top: 100%;
+
+    }
+
+    75% {
+        background-color: bisque;
+        left: 0%;
+        top: 100%;
+    }
+
+    100% {
+        background-color: bisque;
+        left: 0%;
+        top: 0%;
+    }
+
+
+}
+
+.About-Hotel {
+    display: block;
+    height: 100%;
+    width: 500px;
+    background-color: aqua;
+    position: relative;
+}
+

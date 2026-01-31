@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>E Commerce Simple Page</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            font-size: 16px;
+        }
+
+
+        .HeroSectionLogo {
+
+            background: url('picturesNeeded/pexels-photo-10942730.jpeg') center center no-repeat;
+            background-size: cover;
+            opacity: 0.8;
+            width: 100vw;
+            height: 100vh;
+            z-index: 1000;
+        }
+
+        nav {
+            z-index: 8;
+            top: 0%;
+            position: fixed;
+            height: 70px;
+            width: 100vw;
+            min-height: 3em;
+            margin-bottom: 10vh;
+            background: #dcd3d3 center no-repeat;
+            z-index: 1000;
+            box-sizing: border-box;
+
+        }
+
+        #ImageLogo {
+            z-index: 7;
+            display: inline;
+            float: left;
+            height: 3.6rem;
+            background-position: center;
+            background-size: cover;
+            margin-left: 5rem;
+            margin-top: 0.2rem;
+            border-radius: 5%;
+            box-shadow: -0.4rem 0.3rem 0.1rem #00000081;
+            margin-right: 15rem;
+
+
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+            padding: 10px 10px;
+            justify-content: center;
+            margin-top: 0.5rem;
+
+
+
+
+            a {
+                display: block;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                text-decoration: none;
+                margin-right: 1rem;
+                font-size: clamp(0.8rem, 1vh, 1.8rem);
+                padding: 0.5rem 0.5rem;
+                color: #000000bc;
+                text-transform: uppercase;
+                z-index: 98;
+                font-weight: 600;
+                float: right;
+
+
+            }
+
+
+        }
+
+        #womenCategories {
+            display: inline;
+            position: relative;
+            left: 1rem;
+
+            a {
+                position: relative;
+
+            }
+        }
+
+        #DropDownCategories {
+            box-sizing: border-box;
+            display: none;
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ul li a:hover {
+            background-color: rgba(237, 188, 12, 0.957);
+            border-radius: 6px;
+            box-shadow: 0 0 15px rgba(25, 26, 25, 0.315);
+            color: white;
+
+        }
+
+        .HeroSection {
+            width: 70%;
+            max-height: 30%;
+            min-height: 20%;
+            margin-top: 10rem;
+            position: absolute;
+            margin-left: 0;
+            z-index: 7;
+        }
+
+
+        div .HeroSection h1 {
+            display: block;
+            font-size: clamp(1rem, 7.7vh, 10rem);
+            position: relative;
+            color: #a3e635;
+            left: 3rem;
+            top: 5rem;
+            text-shadow: -2px 2px 2.5px #000000;
+            z-index: 1;
+        }
+
+        div .HeroSection h1::first-letter {
+            font-size: 9rem;
+            color: #b22222;
+        }
+
+        div .HeroSection h3 {
+            padding: 1rem 1rem;
+            top: 10rem;
+            left: 15rem;
+            max-width: 100;
+            background-repeat: no-repeat;
+            font-family: sans-serif;
+            position: relative;
+            color: #ffffff;
+            text-shadow: 2px 2px 10px rgba(6, 6, 6, 0.587);
+            font-weight: lighter;
+            z-index: 2;
+
+        }
+
+        form {
+            top: 5rem;
+            left: 2rem;
+            display: flex;
+            max-width: 30rem;
+            padding: 0.5rem;
+            position: relative;
+            justify-content: center;
+            height: 50px;
+            gap: 1rem;
+            z-index: 3;
+
+
+            button {
+                height: 3rem;
+                width: 12rem;
+                background-color: #ffffff3b;
+                padding: 1rem 1rem;
+                border-radius: 10px;
+                font-weight: bolder;
+                font-size: 15px;
+                border: none;
+                font-family: sans-serif;
+                transition: 0.3s ease-in-out;
+
+                p {
+                    color: #000000;
+                    font-weight: bold;
+                    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.587);
+
+                }
+            }
+
+        }
+
+        .Primary:hover,
+        .Secondary:hover {
+            transform: scale(1.03);
+            background-color: rgba(253, 254, 253, 0.541);
+
+        }
+
+
+        div .SeconDiv {
+            position: relative;
+            margin-top: 80px;
+            z-index: 1;
+            background: white no-repeat center;
+            background-size: cover;
+            width: 100vw;
+            height: 100%;
+        }
+
+        #FTitems {
+            position: relative;
+            height: 22rem;
+            text-align: center;
+            margin: 6rem;
+            overflow: hidden;
+            z-index: 5;
+            padding: 0.2rem;
+
+            h2 {
+                display: inline-block;
+                margin: 2rem 0rem;
+                color: black;
+            }
+
+        }
+
+        #_ftItems {
+            display: flex;
+            gap: 1.5rem;
+            z-index: 4;
+
+        }
+
+
+
+
+
+        .FeaturedItems {
+            margin-top: 1rem;
+            z-index: 6;
+            overflow: hidden;
+            border: #00000014 solid 0.1px;
+            height: 13rem;
+            width: 40rem;
+            display: inline;
+            background-color: #ffffff93;
+            box-shadow: -0.1rem 0.2rem 0.19rem #0000003d;
+            border-radius: 0.5rem;
+        }
+
+
+
+        .FeaturedItemsInfo {
+            z-index: 7;
+            position: relative;
+            height: 20%;
+            width: 100%;
+            border: #000000 1px;
+            bottom: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 0.5rem;
+
+            div {
+                display: flex;
+                gap: 1rem;
+                margin-right: 0.3rem;
+                align-items: center;
+            }
+
+            button {
+                height: 1.5rem;
+                width: 4rem;
+                border: none;
+                border-radius: 0.5rem;
+                font-size: 0.6rem;
+                font-weight: bold;
+                box-shadow: -0.1rem 0.1rem 0.1rem rgba(0, 0, 0, 0.226);
+                padding: 0.5rem;
+                background-color: rgba(197, 196, 189, 0.957);
+                filter: contrast(-5);
+                filter: brightness(-5);
+                filter: opacity(-20);
+                transition: transform 0.2s ease-in-out;
+                transition: color 0.2s ease-in-out;
+
+
+            }
+
+        }
+
+        .buybtn:hover,
+        .Smbtn:hover {
+            background-color: rgba(237, 188, 12, 0.957);
+            transform: scale(1.04);
+            color: white;
+
+
+        }
+
+        ._ftImage {
+            height: 13rem;
+            width: 13rem;
+            filter: opacity(0.8);
+            transition: 0.3s ease-in-out;
+            transition: transform 1s ease-in-out;
+        }
+
+        ._ftImage:hover {
+            filter: opacity(1);
+            transform: scale(1.2)
+        }
+
+
+
+
+
+
+
+        #TypeShoes {
+            margin-top: 50%;
+            margin-right: 50%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            width: 70rem;
+            padding-bottom: 2rem;
+        }
+
+
+        div .Items {
+            width: 60rem;
+            height: 26.5rem;
+            border-radius: 0.3rem;
+            margin: 1rem 2rem;
+            box-shadow: 5px 5px 7px rgba(1, 0, 0, 0.171);
+            transition: ease-in-out 0.3s;
+
+        }
+
+        div #BOX1 {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            background-color: rgba(244, 206, 68, 0.281);
+            padding: 1rem 1rem;
+            font-size: 12px;
+            padding: 1rem 2rem;
+            font-weight: bolder;
+            letter-spacing: 0.01rem;
+
+
+        }
+
+        #ClickHere1::first-letter {
+            font-size: 2rem;
+            margin-right: 0.1rem;
+            color: red;
+            display: inline;
+
+        }
+
+        #ClickHere2::first-letter {
+            font-size: 2rem;
+            margin-right: 0.1rem;
+            color: red;
+            display: inline;
+        }
+
+        #ClickHere1::selection,
+        #ClickHere2::selection {
+            background-color: #ff000050;
+            color: #000000;
+            max-height: max-content;
+            opacity: 0.1;
+        }
+
+        #ClickHere1,
+        #ClickHere2 {
+
+            max-width: 33rem;
+            text-align: center;
+            position: relative;
+            bottom: 8%;
+
+        }
+
+
+        #SportsMen {
+            height: 20rem;
+            margin: 1rem 1rem;
+            padding: 1rem 2rem;
+            background-size: cover;
+            background-position: center;
+            opacity: 0.5;
+        }
+
+        div #BOX2 {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            background-color: rgba(90, 254, 164, 0.224);
+            padding: 1rem 1rem;
+            font-size: 12px;
+            padding: 1rem 2rem;
+            font-weight: bolder;
+            text-align: center;
+            letter-spacing: 0.01rem;
+        }
+
+        #SportsWoMan {
+            height: 20rem;
+            margin: 1rem 1rem;
+            padding: 1rem 2rem;
+            background-size: cover;
+            background-position: center;
+            opacity: 0.5;
+        }
+
+        .Items:hover {
+            transform: scale(1.03);
+
+        }
+
+        .ThirdDIv {
+            background: rgb(255, 255, 255);
+            background-size: cover;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5rem;
+        }
+
+        .ThirdContainer {
+            display: flex;
+            gap: 5rem;
+            padding: 1.5rem 2rem;
+        }
+
+        .thresC3 {
+            background-color: rgb(255, 255, 255);
+            width: 40rem;
+            height: 40rem;
+        }
+
+        #Sales1 {
+            background-color: rgb(94, 52, 52);
+            border: solid 0.4px rgba(137, 130, 130, 0.237);
+            height: 15rem;
+            width: 38rem;
+            margin: 0rem 1rem;
+            border-radius: 12px;
+        }
+
+        #SpecialFeatures1 {
+            display: flex;
+            margin: 1rem 1rem;
+            gap: 2rem;
+        }
+
+        .SF {
+            background-color: #edda60;
+            height: 15rem;
+            width: 38rem;
+            border-radius: 0.5rem;
+            border: solid 0.4px rgba(137, 130, 130, 0.237);
+            margin: 0rem 0rem;
+        }
+
+        #SpecialFeatures2 {
+            display: flex;
+            gap: 2rem;
+            margin: 0rem 0rem;
+
+        }
+
+        .SF2 {
+            background-color: #edda60;
+            height: 15rem;
+            width: 30rem;
+            border-radius: 0.5rem;
+        }
+
+        #Sales2 {
+            background-color: rgb(94, 52, 52);
+            height: 15rem;
+            width: 38rem;
+            margin: 1rem 1rem;
+            border-radius: 12px;
+
+        }
+
+
+        footer {
+            height: 400px;
+            width: 100vw;
+            background-color: rgb(255, 255, 255);
+            margin-top: 3rem;
+
+
+        }
+
+        footer {
+            margin: 0rem 2rem;
+            border-top: solid rgba(0, 0, 0, 0.146) 0.1px;
+            background-color: rgb(255, 255, 255);
+            height: 400px;
+            padding: 1rem;
+            display: flex;
+            gap: 2rem;
+
+            div {
+                margin-top: 1rem;
+                height: 100%;
+                width: 25%;
+                padding: 1rem;
+
+            }
+
+        }
+
+        #idFooter1 {
+            list-style-type: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            margin-left: 1rem;
+        }
+
+        #classList1 {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+        }
+
+        .list {
+            margin-bottom: 1rem;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 12.5px;
+
+        }
+
+
+    </style>
+</head>
+
+
+<body onload="loading()">
+    <section>
+        <nav id="NavList">
+            <div id="ImageLogoD">
+                <img id="ImageLogo" src="picturesNeeded/Nike-Logo-1978-present.jpg" alt="Logo">
+            </div>
+
+            <ul>
+                <li>
+                    <a href="LINK">New & Featured</a>
+                </li>
+                <li>
+                    <a href="LINK">Men</a>
+                </li>
+                <li>
+                    <div id="womenCategories">
+                        <a id="Categories" href="LINK">Women
+                        </a>
+                        <div id="DropDownCategories">
+                            <a href="Link">Shoes</a>
+                            <a href="Link">Sneakers</a>
+                            <a href="Link">Accessories</a>
+                            <a href="Link">Best Sales</a>
+                        </div>
+                    </div>
+
+                </li>
+                <li>
+                    <a href="LINK">Kids</a>
+                </li>
+                <li>
+                    <a href="LINK">Sales</a>
+                </li>
+                <li>
+                </li>
+                <li>
+                    <a href="LINK">SNKRs</a>
+                </li>
+                <li>
+                    <a href="LINK">Cart</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="HeroSectionLogo">
+
+
+            <div class="HeroSection">
+                <h3>Premium Sneakers & Shoes for Every Occasion</h3>
+                <h1>Step Into Style, Elevate Your Game</h1>
+                </h3>
+                <form>
+                    <button class="Primary">
+                        <p id="ShopNow">Shop Now</p>
+                    </button>
+                    <button class="Secondary">
+                        <p id="LearnMore">Learn More </p>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+        <div class="SeconDiv">
+            <div id="FTitems">
+                <h2>Feautured Items</h2>
+                <div id="_ftItems">
+                    <div class="FeaturedItems">
+                        <img class="_ftImage" src="picturesNeeded/NIKE+AIR+ZOOM+G.T.+JUMP+2.png" alt="Image"
+                            height="210rem" width="225rem">
+                        <div class="FeaturedItemsInfo">
+                            <div class="_B/S_button">
+                                <button class="buybtn">BUY</button>
+                                <button class="Smbtn">SEE </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="FeaturedItems">
+                        <img class="_ftImage" src="picturesNeeded/OIP.jpg" alt="Image" height="210rem" width="225rem">
+                        <div class="FeaturedItemsInfo">
+                            <div class="_B/S_button">
+                                <button class="buybtn">BUY</button>
+                                <button class="Smbtn">MORE</button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="FeaturedItems">
+                        <img class="_ftImage" src="picturesNeeded/custom-nike-dunk-high-by-you-shoes.png" alt="Image"
+                            height="210rem" width="225rem">
+                        <div class="FeaturedItemsInfo">
+                            <div class="_B/S_button">
+                                <button class="buybtn">BUY</button>
+                                <button class="Smbtn">MORE</button>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="FeaturedItems">
+                        <img class="_ftImage" src="picturesNeeded/OIP (1).jpg" alt="Image" height="210rem"
+                            width="225rem">
+                        <div class="FeaturedItemsInfo">
+                            <div class="_B/S_button">
+                                <button class="buybtn">BUY</button>
+                                <button class="Smbtn">MORE</button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="FeaturedItems">
+                        <img class="_ftImage" src="picturesNeeded/NIKE+DF+BASIC+CREW+SOCK+6PK.png" alt="Image"
+                            height="210rem" width="225rem">
+                        <div class="FeaturedItemsInfo">
+                            <div class="_B/S_button">
+                                <button class="buybtn">BUY</button>
+                                <button class="Smbtn">MORE</button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="FeaturedItems">
+                        <img class="_ftImage" src="picturesNeeded/U+NK+SF+AROBL+L91+CAP.png" alt="Image">
+                        <div class="FeaturedItemsInfo">
+                            <div class="_B/S_button">
+                                <button class="buybtn">BUY</button>
+                                <button class="Smbtn">MORE</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="TypeShoes">
+                <div id="BOX1" class="Items">
+                    <img id="SportsMen" src="picturesNeeded/OIP__1_-removebg-preview.png">
+                    <p id="ClickHere1">Upgrade your look with our premium men's shoes—crafted for
+                        durability,
+                        designed for confidence. Walk in comfort, stand out in style!
+                </div>
+                <div id="BOX2" class="Items">
+                    <img id="SportsWoMan" src="picturesNeeded/140947-running-athlete-female-png-image-high-quality.png">
+                    <p id="ClickHere2">Step into confidence with our stylish and comfortable women's shoes.
+                        Designed for grace, crafted for comfort—because you deserve the best!</p>
+                </div>
+            </div>
+        </div>
+        <div id="Yeah">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer">
+            <ul id="idFooter1">
+                <li class="List1" id="classList1">
+                    <h4>Resources</h4>
+                </li>
+                <li class="list">Find a Store</li>
+                <li class="list">Become A Member</li>
+                <li class="list">Education Discounts</li>
+                <li class="list">Send us FeedBack</li>
+            </ul>
+        </div>
+        <div class="footer">
+            <ul id="idFooter1">
+                <li class="List1" id="classList1">
+                    <h4>Help</h4>
+                </li>
+                <li class="list">Find a Store</li>
+                <li class="list">Become A Member</li>
+                <li class="list">Education Discounts</li>
+                <li class="list">Send us FeedBack</li>
+            </ul>
+        </div>
+        </div>
+        <div class="footer">
+            <ul id="idFooter1">
+                <li class="List1" id="classList1">
+                    <h4>Company</h4>
+                </li>
+                <li class="list">Find a Store</li>
+                <li class="list">Become A Member</li>
+                <li class="list">Education Discounts</li>
+                <li class="list">Send us FeedBack</li>
+            </ul>
+        </div>
+        </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script>
+            function loading(){
+                alert('page loaded!')
+            }
+
+    </script>
+</body>
+
+</html>

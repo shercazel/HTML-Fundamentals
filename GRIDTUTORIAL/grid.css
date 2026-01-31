@@ -1,0 +1,31 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    font-size: 40px;
+}
+
+.Container {
+    height: 80%;
+    width: 60%;
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(auto-fil, minmax(20px, 1fr));
+
+
+}
+.item{
+    border: 1px solid black;
+}
+.item-1{
+    background-color: antiquewhite;
+}
